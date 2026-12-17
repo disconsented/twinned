@@ -84,7 +84,7 @@ OpenAPI document. The feature is read inside `twinned`, so turning it on in
 your `Cargo.toml` is enough:
 
 ```toml
-twinned = { version = "0.1", features = ["salvo"] }
+twinned = { version = "0.3", features = ["salvo"] }
 ```
 
 ## Layout
