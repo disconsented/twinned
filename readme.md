@@ -5,11 +5,12 @@ One struct definition, two generated types. The internal type talks to
 type goes over your API and holds plain keys. The macro also writes the
 conversions between the two, so the two halves cannot drift apart.
 
-## This code is AI slop
+## Part of this code is AI slop
 
-Claude (Anthropic) wrote every line of this crate, including this readme and
-the tests. No human wrote any of it. No human has read it line by line. The
-tests pass, which tells you the tests pass and nothing else.
+A human wrote `define_id!`, the `macro_rules!` macro in `twinned`, by hand.
+Claude (Anthropic) wrote the `dual_struct` proc macro in `twinned-macros`, this
+readme and the tests. No human has read the proc macro line by line. The tests
+pass, which tells you the tests pass and nothing else.
 
 Treat it the way you would treat a snippet from a forum post by a stranger:
 read it, decide for yourself, and keep your own copy if you depend on it. Do
